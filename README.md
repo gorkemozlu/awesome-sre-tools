@@ -153,6 +153,7 @@ A curated list of Site Reliability and Production Engineering tools
 * [Prometheus](https://prometheus.io/)
 * [StackDriver](https://cloud.google.com/stackdriver/)
 * [Sensu](https://sensu.io/)
+* [KubeStellar Console](https://console.kubestellar.io) - Open source AI-powered multi-cluster Kubernetes dashboard for SRE observability and AI-guided operations. 20+ CNCF integrations. CNCF Sandbox project.
 * [Sentry](https://sentry.io/welcome/)
 * [CopperEgg](https://www.idera.com/infrastructure-monitoring-as-a-service)
 * [Crashlytics](https://fabric.io/kits/android/crashlytics)
